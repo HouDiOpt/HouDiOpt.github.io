@@ -173,7 +173,7 @@ Service
 <ul class="profile-rows">
   <li><div><span class="profile-label">President</span><span class="profile-detail">, <a href="https://siamnus.github.io/website/">NUS SIAM Student Chapter</a></span></div><span class="profile-date">Jul. 2025 – Jul. 2026</span></li>
   <li><div><span class="profile-label">Secretary</span><span class="profile-detail">, <a href="https://siamnus.github.io/website/">NUS SIAM Student Chapter</a></span></div><span class="profile-date">Jul. 2024 – Jul. 2025</span></li>
-  <li><div><span class="profile-label">Vice president</span><span class="profile-detail">, <a href="https://www.math.nus.edu.sg/pg/graduate-society/">NUS Mathematics Graduate Society</a></span></div><span class="profile-date">Jul. 2025 – Present</span></li>
+  <li><div><span class="profile-label">Vice president</span><span class="profile-detail">, <a href="https://www.math.nus.edu.sg/pg/graduate-society/">NUS Mathematics Graduate Society</a></span></div><span class="profile-date">Jul. 2025 – Jul. 2026</span></li>
 </ul>
 
 </div>

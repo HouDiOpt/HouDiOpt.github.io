@@ -46,8 +46,8 @@ Publications
 <ol class="research-list">
   <li><h3>On the efficient computation of proximal operators of affine-constrained nonconvex functions</h3>
     <p class="research-authors"><strong>Di Hou</strong>, Tianyun Tang, Kim-Chuan Toh, Shiwei Wang.</p>
-    <p class="research-venue"><span class="journal-name">Mathematics of Operations Research</span>, accepted.</p>
-    <div class="research-links"><a href="https://arxiv.org/abs/2602.23626">arXiv</a></div></li>
+    <p class="research-venue"><span class="journal-name">Mathematics of Operations Research</span> (2026), published online.</p>
+    <div class="research-links"><a href="https://arxiv.org/abs/2602.23626">arXiv</a> <a href="https://pubsonline.informs.org/doi/abs/10.1287/moor.2026.1364">MOR</a></div></li>
   <li><h3>A low-rank augmented Lagrangian method for polyhedral-SDP and moment-SOS relaxations of polynomial optimization</h3>
     <p class="research-authors"><strong>Di Hou</strong>, Tianyun Tang, Kim-Chuan Toh.</p>
     <p class="research-venue"><span class="journal-name">Mathematical Programming</span> (2026): 1-53.</p>

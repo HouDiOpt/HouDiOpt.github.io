@@ -38,7 +38,7 @@ Preprints
     <p class="research-authors">Nachuan Xiao, <strong>Di Hou</strong><sup>*</sup>, Kim-Chuan Toh, submitted.</p></li>
   <li><h3>Sparsity-cone SDP relaxations and applications to variable fixing for sparse quadratic programs</h3>
     <p class="research-authors"><strong>Di Hou</strong>, Thai P.D. Nguyen, Kim-Chuan Toh, Guanyi Wang, submitted.</p>
-    <div class="research-links"><a href="https://arxiv.org/abs/2606.22894">arXiv</a></div></li>
+    <div class="research-links"><a href="https://arxiv.org/abs/2606.22894">arXiv</a> <a href="/files/SCSDP_PKU_2026.pdf">Slides</a></div></li>
 </ol>
 
 Publications

@@ -23,6 +23,9 @@ Preprints
 ------
 <p>Manuscripts are available upon request. <sup>*</sup> Corresponding author.</p>
 <ol class="research-list">
+  <li><h3>A Certified Lazy Dynamic Programming Method for Discrete Adapted Optimal Transport and Barycenters on Scenario Trees</h3>
+    <p class="research-authors"><strong>Di Hou</strong>, Kim-Chuan Toh.</p>
+    <div class="research-links"><a href="https://arxiv.org/abs/2612.07654">arXiv</a></div></li>
   <li><h3>QUADS: An SDP-Based Branch-and-Bound Solver for the Quadratic Assignment Problem</h3>
     <p class="research-authors"><strong>Di Hou</strong>, Thai P.D. Nguyen, Kim-Chuan Toh.</p>
     <div class="research-links"><a href="https://arxiv.org/abs/2611.37131">arXiv</a></div></li>

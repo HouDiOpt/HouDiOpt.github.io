@@ -11,7 +11,7 @@ redirect_from:
 
 <section id="home" aria-labelledby="home-title">
     <div class="hero">
-      <img class="portrait" alt="Di Hou" width="148" height="173" src="/images/houdi2.jpeg">
+      <img class="portrait" alt="Di Hou" width="184" height="215" src="/images/houdi2.jpeg">
       <div>
         <h1 id="home-title">Di Hou <span class="name-local" lang="zh">侯頔</span></h1>
         <p class="position">Research Fellow · National University of Singapore</p>

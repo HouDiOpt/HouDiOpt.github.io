@@ -8,7 +8,7 @@
   <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
   <link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | relative_url }}" title="{{ site.title | escape }} Feed">
-  <link rel="stylesheet" href="{{ '/assets/css/academic-profile.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/academic-profile.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}">
   {% if page.section == "home" %}
   <script>
     // Preserve section links to the former single-page homepage.

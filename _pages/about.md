@@ -23,6 +23,9 @@ Preprints
 ------
 <p>Manuscripts are available upon request. <sup>*</sup> Corresponding author.</p>
 <ol class="research-list">
+  <li><h3>A Bregman Proximal Point Method with Bound Identification for Linearly Constrained Optimal Transport</h3>
+    <p class="research-authors"><strong>Di Hou</strong>, Tianyun Tang, Kim-Chuan Toh.</p>
+    <div class="research-links"><a href="https://arxiv.org/abs/2612.15463">arXiv</a> <a href="https://github.com/HouDiOpt/BIPPA-LCOT">Code</a></div></li>
   <li><h3>A Certified Lazy Dynamic Programming Method for Discrete Adapted Optimal Transport and Barycenters on Scenario Trees</h3>
     <p class="research-authors"><strong>Di Hou</strong>, Kim-Chuan Toh.</p>
     <div class="research-links"><a href="https://arxiv.org/abs/2612.07654">arXiv</a></div></li>
@@ -79,6 +82,9 @@ Publications
 Research Software
 ------
 <div class="research-software">
+  <section class="software-entry"><div class="software-heading"><h3>BIPPA</h3><a href="https://github.com/HouDiOpt/BIPPA-LCOT">Code</a></div>
+    <p>Python solver for linearly constrained optimal transport with CPU and GPU backends.</p>
+    <p class="software-authors">With <a href="https://ttymath.github.io/tianyuntang.github.io/">Tianyun Tang</a> and <a href="https://blog.nus.edu.sg/mattohkc/">Kim-Chuan Toh</a></p></section>
   <section class="software-entry"><div class="software-heading"><h3>RiNNAL</h3><a href="https://github.com/HouDiOpt/RiNNAL">Code</a></div>
     <p>MATLAB solver for doubly nonnegative relaxations of mixed-binary quadratic programs.</p>
     <p class="software-authors">With <a href="https://ttymath.github.io/tianyuntang.github.io/">Tianyun Tang</a> and <a href="https://blog.nus.edu.sg/mattohkc/">Kim-Chuan Toh</a></p></section>

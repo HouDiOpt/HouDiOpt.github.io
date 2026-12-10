@@ -1,36 +1,85 @@
 ---
-layout: archive
-title: "Publications"
-permalink: /publications/
-author_profile: true
+layout: academic-profile
+title: "Papers"
+section: papers
+permalink: /papers/
+description: "Preprints and publications by Di Hou."
+redirect_from:
+  - /publications/
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+<section id="papers" class="subpage">
+    <h1>Papers</h1>
+    <div class="page-index"><a href="#preprints">Preprints</a><a href="#publications">Publications</a></div>
+    <h2 id="preprints">Preprints</h2>
+  <p>Manuscripts without a public link are available upon request. <sup>*</sup> Corresponding author.</p>
+  <ol class="research-list">
+    <li id="bippa"><h3>A Bregman Proximal Point Method with Bound Identification for Linearly Constrained Optimal Transport</h3>
+      <p class="research-authors"><strong>Di Hou</strong>, Tianyun Tang, Kim-Chuan Toh.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2612.15463">arXiv:2612.15463</a> <a href="https://github.com/HouDiOpt/BIPPA-LCOT">Code</a></div>
+    </li>
+    <li id="lazy-dpp"><h3>A Certified Lazy Dynamic Programming Method for Discrete Adapted Optimal Transport and Barycenters on Scenario Trees</h3>
+      <p class="research-authors"><strong>Di Hou</strong>, Kim-Chuan Toh.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2612.07654">arXiv:2612.07654</a></div>
+    </li>
+    <li id="quads"><h3>QUADS: An SDP-Based Branch-and-Bound Solver for the Quadratic Assignment Problem</h3>
+      <p class="research-authors"><strong>Di Hou</strong>, Thai P.D. Nguyen, Kim-Chuan Toh.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2611.37131">arXiv:2611.37131</a></div>
+    </li>
+    <li id="bregman-admm"><h3>A logarithmic-dual-update Bregman ADMM for optimal transport</h3>
+      <p class="research-authors"><strong>Di Hou</strong>, Kim-Chuan Toh, submitted.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2610.08087">arXiv:2610.08087</a></div>
+    </li>
+    <li id="mcadmm"><h3>McADMM: A Multi-Clique Augmented Lagrangian-Based Algorithm for Large-Scale Sparse SDPs with Bound Constraints</h3>
+      <p class="research-authors">Kristo Nugraha Lian, Nehal Ahmed Shaikh, <strong>Di Hou</strong><sup>*</sup>, Xingyu Xie, Kim-Chuan Toh, submitted.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2610.01503">arXiv:2610.01503</a></div>
+    </li>
+    <li><h3>An inexact Halpern-accelerated preconditioned generalized proximal point algorithm for the maximal monotone inclusion problem</h3>
+      <p class="research-authors">Lei Yang, Haihang Lan, <strong>Di Hou</strong><sup>*</sup>, Ling Liang, Kim-Chuan Toh, submitted.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2610.05742">arXiv:2610.05742</a></div>
+    </li>
+    <li><h3>A dual-certificate procedure for cut generation and presolving in polynomial optimization</h3>
+      <p class="research-authors"><strong>Di Hou</strong>, Kim-Chuan Toh, submitted.</p>
+    </li>
+    <li><h3>Dual parameterization for nonconvex constrained optimization</h3>
+      <p class="research-authors">Nachuan Xiao, <strong>Di Hou</strong><sup>*</sup>, Kim-Chuan Toh, submitted.</p>
+    </li>
+    <li id="rinnal-s"><h3>Sparsity-cone SDP relaxations and applications to variable fixing for sparse quadratic programs</h3>
+      <p class="research-authors"><strong>Di Hou</strong>, Thai P.D. Nguyen, Kim-Chuan Toh, Guanyi Wang, submitted.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2606.22894">arXiv:2606.22894</a> <a href="/files/SCSDP_PKU_2026.pdf">Slides</a></div>
+    </li>
+  </ol>
+  <h2 id="publications">Publications</h2>
+  <ol class="research-list">
+    <li><h3>On the efficient computation of proximal operators of affine-constrained nonconvex functions</h3>
+      <p class="research-authors"><strong>Di Hou</strong>, Tianyun Tang, Kim-Chuan Toh, Shiwei Wang.</p>
+      <p class="research-venue"><span class="journal-name">Mathematics of Operations Research</span> (2026), published online.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2602.23626">arXiv:2602.23626</a> <a href="https://pubsonline.informs.org/doi/abs/10.1287/moor.2026.1364">MOR</a></div>
+    </li>
+    <li id="rinnal-pop"><h3>A low-rank augmented Lagrangian method for polyhedral-SDP and moment-SOS relaxations of polynomial optimization</h3>
+      <p class="research-authors"><strong>Di Hou</strong>, Tianyun Tang, Kim-Chuan Toh.</p>
+      <p class="research-venue"><span class="journal-name">Mathematical Programming</span> (2026), published online.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2512.06359">arXiv:2512.06359</a> <a href="https://link.springer.com/article/10.1007/s10107-026-02395-5">MP</a> <a href="/files/RiNNALPOP-v2.pdf">Slides</a></div>
+    </li>
+    <li id="rinnal-plus"><h3>RiNNAL+: A Riemannian ALM solver for SDP-RLT relaxations of mixed-binary quadratic programs</h3>
+      <p class="research-authors"><strong>Di Hou</strong>, Tianyun Tang, Kim-Chuan Toh.</p>
+      <p class="research-venue"><span class="journal-name">Mathematical Programming Computation</span> 18 (2026): 679–735.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2507.13776">arXiv:2507.13776</a> <a href="https://link.springer.com/article/10.1007/s12532-026-00303-8">MPC</a> <a href="https://github.com/HouDiOpt/RiNNALplus">Code</a> <a href="/files/RiNNALplus_ICCOPT.pdf">Slides</a></div>
+    </li>
+    <li id="rinnal"><h3>A low-rank augmented Lagrangian method for doubly nonnegative relaxations of mixed-binary quadratic programs</h3>
+      <p class="research-authors"><strong>Di Hou</strong>, Tianyun Tang, Kim-Chuan Toh.</p>
+      <p class="research-venue"><span class="journal-name">Operations Research</span> 74(3) (2026): 1626–1647.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2502.13849">arXiv:2502.13849</a> <a href="https://pubsonline.informs.org/doi/full/10.1287/opre.2024.1137">OR</a> <a href="https://github.com/HouDiOpt/RiNNAL">Code</a> <a href="/files/RiNNAL.pdf">Slides</a></div>
+    </li>
+    <li id="sparse-newton"><h3>A sparse smoothing Newton method for solving discrete optimal transport problems</h3>
+      <p class="research-authors"><strong>Di Hou</strong>, Ling Liang, Kim-Chuan Toh.</p>
+      <p class="research-venue"><span class="journal-name">ACM Transactions on Mathematical Software</span> 50, no. 3 (2024): 1–26.</p>
+      <div class="research-links"><a href="https://arxiv.org/abs/2311.06448">arXiv:2311.06448</a> <a href="https://dl.acm.org/doi/full/10.1145/3688800">TOMS</a> <a href="/files/SqSN_pre.pdf">Slides</a></div>
+    </li>
+    <li><h3>Block mirror stochastic gradient method for stochastic optimization</h3>
+      <p class="research-authors">Jinda Yang, Haiming Song, Xinxin Li, <strong>Di Hou</strong>.</p>
+      <p class="research-venue"><span class="journal-name">Journal of Scientific Computing</span> 94, no. 3 (2023): 69.</p>
+      <div class="research-links"><a href="https://link.springer.com/article/10.1007/s10915-023-02110-y">JSC</a></div>
+    </li>
+  </ol>
+  </section>

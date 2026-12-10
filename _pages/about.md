@@ -37,8 +37,8 @@ redirect_from:
       </article>
       <article class="topic">
         <h3>Global Optimization</h3>
-        <div><p>Branch-and-bound for discrete and mixed-binary quadratic optimization, with valid lower bounds from SDP relaxations.</p>
-        <div class="links"><a href="/papers/#quads">QUADS</a></div></div>
+        <div><p>SDP-based branch-and-bound for quadratic optimization, and dual certificates for cut generation and presolving in polynomial optimization.</p>
+        <div class="links"><a href="/papers/#quads">QUADS</a><a href="/papers/#polycut">Dual-certificate cuts</a></div></div>
       </article>
     </section>
   </section>
